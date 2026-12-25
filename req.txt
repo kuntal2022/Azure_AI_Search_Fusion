@@ -1,0 +1,77 @@
+# ---- Core ----
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+langgraph-prebuilt
+langgraph-sdk
+langgraph-cli[inmem]
+langsmith
+
+# ---- LLM providers (jo use karna ho rakho) ----
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-huggingface
+
+# ---- Tools ----
+langchain-tavily
+tavily-python
+duckduckgo-search
+wikipedia
+
+# ---- Persistence: SQLite ----
+langgraph-checkpoint-sqlite
+aiosqlite
+
+# ---- Persistence: PostgreSQL ----
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+psycopg-pool
+langchain-postgres        # PGVector / chat history
+sqlalchemy
+asyncpg
+
+# ---- Vector stores ----
+faiss-cpu
+chromadb
+
+# ---- Utils ----
+pydantic
+python-dotenv
+
+duckduckgo-search
+ddgs
+
+langchain-docling
+pypdf
+pymupdf
+langchain-pymupdf4llm
+langchain-chroma
+langchain-cohere
+
+# Azure RAG
+azure-search-documents
+azure-identity
+azure-storage-blob
+azure-ai-documentintelligence
+azure-keyvault-secrets
+azure-core
+azure-cosmos
+
+
+
+
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+python-dotenv
+
+# Deployment and monitoring
+gunicorn
+azure-monitor-opentelemetry
+
+
