@@ -239,8 +239,7 @@ COHER_API_KEY=             # only for the Cohere rerank experiment
 - The `rewrite_question` prompt can change the meaning of a question that was already complete.
 - `remember` runs before the router, adds one LLM call per question, and can save facts from a message that is later blocked.
 - Judge scores and suggestions accumulate within a thread.
-- LangGraph topics still to add: tools and `ToolNode`, human-in-the-loop, streaming, parallel nodes, subgraphs.
-- Move the notebook code into Python modules, add an API, and package it with Docker.
+
 
 ## Cost
 
